@@ -1,0 +1,7 @@
+7102779dfda7bf1fdd4b224b7becb2e3021f7657e43bd33f48e6cc081dd63f72  math-coordinate-plaza-1.0.0.zip
+d0a0902defaa01c825e0f9c6bfb38cd8e2e045277fb46ea780079f21ffaa97b4  minigame-arena-1.0.0.zip
+011a9e96039ca430b9b23e1009c61f728fe521ccae4b4d0dfc6f053fed490432  npc-village-1.0.0.zip
+bc28c4e6f59d7e3cef909056ffa22d33b9cb8120c8ae094bb260c72039a3d29b  sample-hello-item-0.1.0.zip
+28bd7910db19794e3b640ad24b4aeb04ecfadfe57a81f1588be6a5ffd7b257dc  science-sun-weather-1.0.0.zip
+35b3f2b4e671ffd3760844eca8c405c0b3636ba34f9c877e19eb5955ff2f46ec  social-town-map-1.0.0.zip
+d777a43e5fdd6f4028afc6d839b0fb906d256ee9d77404f44060b9346de6e1d8  worldcraft-0.1.0.jar
