@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "generatedAt": "2027-01-01T11:49:40.756Z",
+  "packs": [
+    {
+      "id": "math-coordinate-plaza",
+      "version": "1.0.0",
+      "title": "座標とかけ算の広場",
+      "summary": "方眼の広場で、ブロックの長方形や箱の数（面積・体積）を当てたり、(x, z) の座標を答えたり立ったりする算数・数学の授業用ワールド",
+      "subjects": [
+        "算数",
+        "プログラミング"
+      ],
+      "grades": [
+        "小4",
+        "小5",
+        "小6",
+        "中1"
+      ],
+      "tags": [
+        "算数",
+        "数学",
+        "面積",
+        "体積",
+        "かけ算",
+        "座標",
+        "正の数・負の数",
+        "NPC",
+        "クイズ",
+        "授業用ワールド"
+      ],
+      "minutes": 45,
+      "players": {
+        "min": 1,
+        "max": 30
+      },
+      "authors": [
+        {
+          "name": "WorldCraft",
+          "url": "https://github.com/0x48lab/worldcraft"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "worldcraft": ">=0.1.0",
+      "minecraft": "26.3",
+      "thumbnail": "content/math-coordinate-plaza/thumbnail.png",
+      "download": "downloads/math-coordinate-plaza-1.0.0.zip",
+      "scripts": [
+        "先生/広場を建てる.kts",
+        "座標の案内人.kts",
+        "生徒/九九の柱.kts",
+        "生徒/体積.kts",
+        "生徒/面積.kts",
+        "面積の先生.kts"
+      ],
+      "npcs": [
+        "面積の先生",
+        "座標の案内人"
+      ],
+      "structures": 0
+    },
+    {
+      "id": "minigame-arena",
+      "version": "1.0.0",
+      "title": "ミニゲームの会場",
+      "summary": "ミニゲーム編の会場。宝集めのタイムアタック場・チーム対戦の島と橋・ベッドウォーズの空の島を先生用のスクリプトで建て、チャットの合図でゲームを進めます",
+      "subjects": [
+        "プログラミング"
+      ],
+      "grades": [
+        "小3",
+        "小4",
+        "小5",
+        "小6",
+        "中1",
+        "中2",
+        "中3"
+      ],
+      "tags": [
+        "ミニゲーム編",
+        "ミニゲーム",
+        "宝集め",
+        "チーム対戦",
+        "ベッドウォーズ",
+        "スコア",
+        "チーム",
+        "エリア",
+        "会場"
+      ],
+      "minutes": 90,
+      "players": {
+        "min": 2,
+        "max": 30
+      },
+      "authors": [
+        {
+          "name": "WorldCraft",
+          "url": "https://github.com/0x48lab/worldcraft"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "worldcraft": ">=0.1.0",
+      "minecraft": "26.3",
+      "thumbnail": "content/minigame-arena/thumbnail.png",
+      "download": "downloads/minigame-arena-1.0.0.zip",
+      "scripts": [
+        "ゲーム係.kts",
+        "チーム対戦.kts",
+        "ベッドウォーズ.kts",
+        "先生/会場を建てる.kts",
+        "宝集め.kts",
+        "生徒/作戦係.kts",
+        "生徒/結果発表.kts"
+      ],
+      "npcs": [
+        "ゲーム係"
+      ],
+      "structures": 0
+    },
+    {
+      "id": "npc-village",
+      "version": "1.0.0",
+      "title": "NPC の村",
+      "summary": "NPC編の会場。村長・道具屋・エンチャント屋・ポーション屋・案内人・訓練官と、そのお手本のスクリプト、村を建てる先生用のスクリプト（アイテムに付けて使う）が入っています",
+      "subjects": [
+        "プログラミング"
+      ],
+      "grades": [
+        "小3",
+        "小4",
+        "小5",
+        "小6",
+        "中1",
+        "中2",
+        "中3"
+      ],
+      "tags": [
+        "NPC編",
+        "NPC",
+        "会話",
+        "お店",
+        "エンチャント",
+        "ポーション",
+        "案内",
+        "模擬戦",
+        "クエスト",
+        "フラグ",
+        "会場"
+      ],
+      "minutes": 90,
+      "players": {
+        "min": 1,
+        "max": 30
+      },
+      "authors": [
+        {
+          "name": "WorldCraft",
+          "url": "https://github.com/0x48lab/worldcraft"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "worldcraft": ">=0.1.0",
+      "minecraft": "26.3",
+      "thumbnail": "content/npc-village/thumbnail.png",
+      "download": "downloads/npc-village-1.0.0.zip",
+      "scripts": [
+        "エンチャント屋.kts",
+        "ポーション屋.kts",
+        "先生/村を建てる.kts",
+        "村長.kts",
+        "案内人.kts",
+        "訓練官.kts",
+        "道具屋.kts"
+      ],
+      "npcs": [
+        "村長",
+        "道具屋",
+        "エンチャント屋",
+        "ポーション屋",
+        "案内人",
+        "訓練官"
+      ],
+      "structures": 0
+    },
+    {
+      "id": "sample-hello-item",
+      "version": "0.1.0",
+      "title": "（見本）こんにちは、アイテム",
+      "summary": "アイテムに付けて右クリックすると「こんにちは」と出るだけの、いちばん小さなパック。サイトとビルドの確認用の見本です",
+      "subjects": [
+        "プログラミング"
+      ],
+      "grades": [
+        "小3",
+        "小4",
+        "小5",
+        "小6"
+      ],
+      "tags": [
+        "見本",
+        "アイテム",
+        "はじめて"
+      ],
+      "minutes": 10,
+      "players": {
+        "min": 1,
+        "max": 30
+      },
+      "authors": [
+        {
+          "name": "HackLab",
+          "url": "https://github.com/0x48lab"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "worldcraft": ">=0.1.0",
+      "minecraft": "26.3",
+      "thumbnail": null,
+      "download": "downloads/sample-hello-item-0.1.0.zip",
+      "scripts": [
+        "こんにちは.kts"
+      ],
+      "npcs": [],
+      "structures": 0
+    },
+    {
+      "id": "science-sun-weather",
+      "version": "1.0.0",
+      "title": "太陽と天気の観察所",
+      "summary": "方位の柱が立つ観察台で、NPC に時刻と天気を変えてもらい、太陽・月の見える方位や空のようすを観察する理科の授業用ワールド。マイクラと本物のちがいもくらべます",
+      "subjects": [
+        "理科",
+        "プログラミング"
+      ],
+      "grades": [
+        "小3",
+        "小4",
+        "小5",
+        "小6"
+      ],
+      "tags": [
+        "理科",
+        "太陽",
+        "月",
+        "方位",
+        "影",
+        "天気",
+        "雨",
+        "雷",
+        "観察",
+        "NPC",
+        "授業用ワールド"
+      ],
+      "minutes": 45,
+      "players": {
+        "min": 1,
+        "max": 30
+      },
+      "authors": [
+        {
+          "name": "WorldCraft",
+          "url": "https://github.com/0x48lab/worldcraft"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "worldcraft": ">=0.1.0",
+      "minecraft": "26.3",
+      "thumbnail": "content/science-sun-weather/thumbnail.png",
+      "download": "downloads/science-sun-weather-1.0.0.zip",
+      "scripts": [
+        "先生/観察所を建てる.kts",
+        "天気の先生.kts",
+        "太陽の先生.kts",
+        "時報.kts",
+        "生徒/時計.kts",
+        "生徒/観察.kts"
+      ],
+      "npcs": [
+        "太陽の先生",
+        "天気の先生"
+      ],
+      "structures": 0
+    },
+    {
+      "id": "social-town-map",
+      "version": "1.0.0",
+      "title": "町づくりと地図",
+      "summary": "9 つの区画の町を歩き、屋根の地図記号を上から見て、方位と土地の使われ方を学ぶ社会の授業用ワールド。南の空き地に自分たちの町をつくります",
+      "subjects": [
+        "社会",
+        "プログラミング"
+      ],
+      "grades": [
+        "小3",
+        "小4"
+      ],
+      "tags": [
+        "社会",
+        "地図",
+        "地図記号",
+        "方位",
+        "8方位",
+        "町づくり",
+        "区画",
+        "エリア",
+        "NPC",
+        "授業用ワールド"
+      ],
+      "minutes": 45,
+      "players": {
+        "min": 1,
+        "max": 30
+      },
+      "authors": [
+        {
+          "name": "WorldCraft",
+          "url": "https://github.com/0x48lab/worldcraft"
+        }
+      ],
+      "license": "CC-BY-4.0",
+      "worldcraft": ">=0.1.0",
+      "minecraft": "26.3",
+      "thumbnail": "content/social-town-map/thumbnail.png",
+      "download": "downloads/social-town-map-1.0.0.zip",
+      "scripts": [
+        "先生/町を建てる.kts",
+        "区画.kts",
+        "生徒/地図記号.kts",
+        "生徒/方位.kts",
+        "町の案内人.kts"
+      ],
+      "npcs": [
+        "町の案内人"
+      ],
+      "structures": 0
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+name: release
+
+# 公開用のリポジトリ（0x48lab/worldcraft-site）で動くワークフロー。
+# ソースのリポジトリ（非公開）の release.yml が、jar・zip・説明だけのコミットに v* のタグを付けて push してくる。
+# そのタグのコミットに入っているこのファイルが動き、GitHub Releases を作る。
+# 公開側の既定のブランチ（gh-pages）にも同じファイルを置く（pages.yml）。2026-12-30 に、既定のブランチに無いままタグを送ったら動かなかったため。
+# 手で動かすときは workflow_dispatch でタグを指定する。
+# ここを直すときは、ソースのリポジトリの .github/site-release/release.yml を直す（公開側では直さない）。
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "リリースを作るタグ（例: v0.1.0）"
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    name: GitHub Releases に置く
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.tag || github.ref }}
+
+      - name: リリースを作る（同じタグのリリースがもうあれば、添付を入れかえる）
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ inputs.tag || github.ref_name }}
+        run: |
+          set -euo pipefail
+          case "$TAG" in v*) ;; *) echo "::error::タグは v で始まるもの（$TAG）"; exit 1 ;; esac
+          [ -f notes.md ] && [ -d assets ] || { echo "::error::$TAG に notes.md と assets/ がありません"; exit 1; }
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" assets/* --clobber
+            gh release edit "$TAG" --notes-file notes.md
+          else
+            gh release create "$TAG" assets/* \
+              --title "WorldCraft ${TAG}" \
+              --notes-file notes.md \
+              --verify-tag
+          fi
